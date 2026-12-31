@@ -14,6 +14,7 @@ import { SVGFilters } from "./SVGFilters";
 import "./App.css";
 
 const cx = (...classes) => classes.filter(Boolean).join(" ");
+const publicAsset = (path) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, "")}`;
 
 const MAX_LEAVES = 5;
 const FLIP_LOCK_MS = 800;
@@ -32,28 +33,28 @@ const GAMING_PAGES = {
   page2: [
     {
       id: "g1-1",
-      src: "/photos/Screenshot%202026-04-28%20005632.png",
+      src: publicAsset("/photos/Screenshot%202026-04-28%20005632.png"),
       placeholder: false,
       caption: "First hike together",
       label: "Photo 1",
     },
     {
       id: "g1-2",
-      src: "/photos/Screenshot%202026-12-02%20012159.png",
+      src: publicAsset("/photos/Screenshot%202026-12-02%20012159.png"),
       placeholder: false,
       caption: "Midnight mini games",
       label: "Photo 2",
     },
     {
       id: "g1-3",
-      src: "/photos/Screenshot%202026-08-10%20232851.png",
+      src: publicAsset("/photos/Screenshot%202026-08-10%20232851.png"),
       placeholder: false,
       caption: "AHHAHAHAHA",
       label: "Photo 3",
     },
     {
       id: "g1-4",
-      src: "/photos/Screenshot%202026-12-02%20004747.png ",
+      src: publicAsset("/photos/Screenshot%202026-12-02%20004747.png "),
       placeholder: false,
       caption: "Monopoly",
       label: "Photo 4",
@@ -62,28 +63,28 @@ const GAMING_PAGES = {
   page3: [
     {
       id: "g2-1",
-      src: "/photos/Screenshot%202026-08-16%20220759.png",
+      src: publicAsset("/photos/Screenshot%202026-08-16%20220759.png"),
       placeholder: false,
       caption: "Squid games",
       label: "Photo 5",
     },
     {
       id: "g2-2",
-      src: "/photos/Screenshot%202026-09-26%20000106.png",
+      src: publicAsset("/photos/Screenshot%202026-09-26%20000106.png"),
       placeholder: false,
       caption: "Blackjack",
       label: "Photo 6",
     },
     {
       id: "g2-3",
-      src: "/photos/Screenshot%202026-08-21%20195251.png",
+      src: publicAsset("/photos/Screenshot%202026-08-21%20195251.png"),
       placeholder: false,
       caption: "Hikeee",
       label: "Photo 7",
     },
     {
       id: "g2-4",
-      src: "/photos/Screenshot%202026-09-11%20230148.png",
+      src: publicAsset("/photos/Screenshot%202026-09-11%20230148.png"),
       placeholder: false,
       caption: "Machine Party",
       label: "Photo 8",
@@ -92,28 +93,28 @@ const GAMING_PAGES = {
   page4: [
     {
       id: "g3-1",
-      src: "/photos/Screenshot%202026-09-12%20220620.png",
+      src: publicAsset("/photos/Screenshot%202026-09-12%20220620.png"),
       placeholder: false,
       caption: "Random SS",
       label: "Photo 9",
     },
     {
       id: "g3-2",
-      src: "/photos/Screenshot%202026-09-27%20220339.png ",
+      src: publicAsset("/photos/Screenshot%202026-09-27%20220339.png "),
       placeholder: false,
       caption: "Slaaayyy",
       label: "Photo 10",
     },
     {
       id: "g3-3",
-      src: "/photos/Screenshot%202026-09-24%20171936.png",
+      src: publicAsset("/photos/Screenshot%202026-09-24%20171936.png"),
       placeholder: false,
       caption: "Speed draw",
       label: "Photo 11",
     },
     {
       id: "g3-4",
-      src: "/photos/Screenshot%202026-09-27%20230414.png ",
+      src: publicAsset("/photos/Screenshot%202026-09-27%20230414.png "),
       placeholder: false,
       caption: "Baker yarn",
       label: "Photo 12",
@@ -122,7 +123,7 @@ const GAMING_PAGES = {
   page5: [
     {
       id: "g4-1",
-      src: "/photos/Screenshot%202026-09-24%20175241.png",
+      src: publicAsset("/photos/Screenshot%202026-09-24%20175241.png"),
       placeholder: false,
       caption: "Speed draw shenanigans",
       label: "Photo 13",
@@ -130,7 +131,7 @@ const GAMING_PAGES = {
     },
     {
       id: "g4-2",
-      src: "/photos/Screenshot%202026-09-24%20173601.png",
+      src: publicAsset("/photos/Screenshot%202026-09-24%20173601.png"),
       placeholder: false,
       caption: "Speed draw shenanigans 2",
       label: "Photo 14",
@@ -138,7 +139,7 @@ const GAMING_PAGES = {
     },
     {
       id: "g4-3",
-      src: "/photos/Screenshot%202026-08-17%20171557.png",
+      src: publicAsset("/photos/Screenshot%202026-08-17%20171557.png"),
       placeholder: false,
       caption: "Gakuran art",
       label: "Photo 15",
@@ -146,7 +147,7 @@ const GAMING_PAGES = {
     },
     {
       id: "g4-4",
-      src: "/photos/Screenshot%202026-09-24%20171116.png",
+      src: publicAsset("/photos/Screenshot%202026-09-24%20171116.png"),
       placeholder: false,
       caption: "Speed draw shenanigans 3",
       label: "Photo 16",
@@ -156,14 +157,14 @@ const GAMING_PAGES = {
   page6: [
     {
       id: "g5-1",
-      src: "/photos/Screenshot%202026-09-25%20234100.png",
+      src: publicAsset("/photos/Screenshot%202026-09-25%20234100.png"),
       placeholder: false,
       caption: "AHSHASHSAHSAHASHAHAHHAH",
       label: "Photo 17",
     },
     {
       id: "g5-2",
-      src: "/photos/Screenshot%202026-08-16%20190726.png",
+      src: publicAsset("/photos/Screenshot%202026-08-16%20190726.png"),
       placeholder: false,
       caption: "Peak",
       label: "Photo 18",
@@ -171,7 +172,7 @@ const GAMING_PAGES = {
     {
       id: "g5-3",
 
-      src: "/photos/Screenshot%202026-05-28%20020825.png",
+      src: publicAsset("/photos/Screenshot%202026-05-28%20020825.png"),
       placeholder: false,
       caption: "♥",
       label: "Photo 19 — Featured",
@@ -345,7 +346,7 @@ function Page1OpeningNote() {
       </div>
       <img
         className="gif-sticker gif-opening"
-        src="/gif/Snoopy/coucou-mon-c%C5%93ur.gif"
+        src={publicAsset("/gif/Snoopy/coucou-mon-c%C5%93ur.gif")}
         alt=""
         aria-hidden="true"
       />
@@ -466,7 +467,7 @@ function Page6GamingV({ onSelectPhoto }) {
       </div>
       <img
         className="gif-sticker gif-page6"
-        src="/gif/stitch/lilo-and-stitch-animation.gif"
+        src={publicAsset("/gif/stitch/lilo-and-stitch-animation.gif")}
         alt=""
         aria-hidden="true"
       />
@@ -548,7 +549,7 @@ function Page7FiveLetters({ onOpenLetter }) {
       </div>
       <img
         className="gif-sticker gif-letters"
-        src="/gif/stitch/stitch.gif"
+        src={publicAsset("/gif/stitch/stitch.gif")}
         alt=""
         aria-hidden="true"
       />
@@ -579,7 +580,7 @@ function Page8FinalNote({ onOpenFinalNote }) {
       <div className="final-footer-note">A reminder</div>
       <img
         className="gif-sticker gif-final-page"
-        src="/gif/Snoopy/snoopy.gif"
+        src={publicAsset("/gif/Snoopy/snoopy.gif")}
         alt=""
         aria-hidden="true"
       />
@@ -884,7 +885,7 @@ function RevealDock({ audio }) {
         <div className="music-btn-wrap">
           <img
             className={cx("dock-snoopy-gif", !audio.musicOn && "is-paused")}
-            src="/gif/Snoopy/snoopy-music.gif"
+            src={publicAsset("/gif/Snoopy/snoopy-music.gif")}
             alt=""
             aria-hidden="true"
           />
@@ -1050,7 +1051,7 @@ function App() {
         ref={audio.audioRef}
         loop
         preload="auto"
-        src="/music/Harry%20Styles%20-%20Coming%20Up%20Roses%20.mp3"
+        src={publicAsset("/music/Harry%20Styles%20-%20Coming%20Up%20Roses%20.mp3")}
       />
       <section className="stage">
         <Book
