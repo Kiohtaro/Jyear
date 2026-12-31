@@ -88,12 +88,13 @@ export function useAudioSystem() {
     audio.volume = volume;
     try {
       await audio.play();
+      stopFallback();
       setUsingFallback(false);
     } catch {
       setUsingFallback(true);
       startFallback();
     }
-  }, [musicOn, startFallback, volume]);
+  }, [musicOn, startFallback, stopFallback, volume]);
 
   const toggleMusic = useCallback(() => {
     setMusicOn((current) => {

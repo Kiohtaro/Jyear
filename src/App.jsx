@@ -227,8 +227,8 @@ const FIVE_LETTERS = [
   {
     id: "letter-5",
     number: "05",
-    label: "Letter 5",
-    title: "The fifth letter",
+    label: "",
+    title: "Fifth",
     locked: false,
     seal: "V",
     accent: "gold",
@@ -925,6 +925,24 @@ function App() {
   const flipTimerRef = useRef(null);
   const suppressCoverClickRef = useRef(false);
   const audio = useAudioSystem();
+  const startMusic = audio.startMusic;
+
+  useEffect(() => {
+    startMusic();
+
+    const unlockMusic = () => {
+      startMusic();
+      window.removeEventListener("pointerdown", unlockMusic);
+      window.removeEventListener("keydown", unlockMusic);
+    };
+
+    window.addEventListener("pointerdown", unlockMusic, { once: true });
+    window.addEventListener("keydown", unlockMusic, { once: true });
+    return () => {
+      window.removeEventListener("pointerdown", unlockMusic);
+      window.removeEventListener("keydown", unlockMusic);
+    };
+  }, [startMusic]);
 
   useEffect(
     () => () => {
