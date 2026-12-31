@@ -244,7 +244,7 @@ You made ordinary days feel a little less ordinary, and there were times when a 
 I want you to know that your presence made this year a lot more meaningful.I dont think words will ever fully express how much I appreciate you.
 
 Thank you for being you.Thank you for making an effort, for letting me be part of your little world, and for allowing me to be part of mine with you.`,
-    signature: "Love Ian",
+    signature: "Always, with love, Ian",
   },
 ];
 
@@ -266,7 +266,7 @@ You are never too much, you are never a burden and you never had to do anything 
 Thank you for letting me know you, even if it was only for a few months. I'll always be grateful that I got the chance.
 
 You deserve all the good things this world has to offer.`,
-  signature: "Love Ian ♥",
+  signature: "Always, with love, Ian ♥",
 };
 
 function Tape({ className = "" }) {
